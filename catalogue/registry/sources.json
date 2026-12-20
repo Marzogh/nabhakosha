@@ -1,0 +1,20 @@
+{
+  "akashvani": {
+    "name": "Akashvani station directory",
+    "maintainer": "codito",
+    "repository": "https://github.com/codito/akashvani",
+    "branch": "master",
+    "file": "stations.json",
+    "licence": "CC0-1.0",
+    "broadcaster": "Prasar Bharati",
+    "adapter": "tools/nabhakosha.py"
+  },
+  "radio-browser": {
+    "name": "Radio Browser",
+    "homepage": "https://www.radio-browser.info/",
+    "api": "https://docs.radio-browser.info/",
+    "licence": "public domain (directory data)",
+    "adapter": "tools/radio_browser.py",
+    "publication": "reviewed promotion only"
+  }
+}

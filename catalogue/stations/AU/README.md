@@ -1,0 +1,1 @@
+Place the existing Nabhavani Australian records here as one or more v1 JSON catalogues. Use the exact existing IDs and stream labels/URLs. Do not infer IDs from names or copy a failed stream as a verified working endpoint. The import-manual command can select Australian records from an existing full Nabhavani v1 export.

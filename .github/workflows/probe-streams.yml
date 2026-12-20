@@ -1,0 +1,52 @@
+name: Test published audio streams
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: Maximum number of stations to test (0 means all)
+        type: number
+        default: 0
+  schedule:
+    - cron: '43 4 * * 0'
+permissions:
+  contents: read
+concurrency:
+  group: nabhakosha-probe
+  cancel-in-progress: false
+jobs:
+  decode:
+    if: github.repository == 'Marzogh/nabhakosha' && github.ref == 'refs/heads/catalogue'
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Retrieve one published release
+        shell: bash
+        run: |
+          set -euo pipefail
+          tag=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName)
+          gh release download "$tag" --repo "$GITHUB_REPOSITORY" --dir "$RUNNER_TEMP/probe-release"
+          python tools/nabhakosha.py validate "$RUNNER_TEMP/probe-release"
+      - name: Decode audio
+        env:
+          PROBE_LIMIT: ${{ inputs.limit || 0 }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=()
+          if [ "$PROBE_LIMIT" != 0 ]; then args+=(--limit "$PROBE_LIMIT"); fi
+          python tools/nabhakosha.py probe "$RUNNER_TEMP/probe-release/catalogue-v1.json" \
+            --location 'GitHub Actions hosted Ubuntu runner (exact network region unspecified)' \
+            --output "$RUNNER_TEMP/stream-results.json" "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: stream-results
+          path: ${{ runner.temp }}/stream-results.json
+          retention-days: 30

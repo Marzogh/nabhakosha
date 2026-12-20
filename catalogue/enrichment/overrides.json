@@ -1,0 +1,78 @@
+{
+  "akashvani-kozhikode": {
+    "fields": {
+      "country": "India",
+      "description": "684 kHz MW | Kozhikode, Kerala, India | Malayalam",
+      "frequency": "684 kHz MW",
+      "language": "Malayalam",
+      "name": "Akashvani Kozhikode (Calicut)"
+    },
+    "metadata": {
+      "frequencyNote": "Existing Nabhavani display; current terrestrial assignment not independently verified."
+    },
+    "preferredStreams": [
+      {
+        "label": "Waves HLS candidate",
+        "url": "https://radio.wavespb.com/live/8321393de70015fc/8321393de70015fc.m3u8"
+      }
+    ]
+  },
+  "akashvani-tirupati": {
+    "fields": {
+      "country": "India",
+      "description": "103.2 / 107.5 MHz FM | Tirupati, Andhra Pradesh, India | Telugu",
+      "frequency": "103.2 / 107.5 MHz FM",
+      "language": "Telugu",
+      "name": "Akashvani Tirupati"
+    },
+    "metadata": {
+      "frequencyNote": "Existing Nabhavani display; current terrestrial assignment not independently verified."
+    },
+    "preferredStreams": [
+      {
+        "label": "Waves HLS candidate",
+        "url": "https://radio.wavespb.com/live/1119aa26b4e9f653/1119aa26b4e9f653.m3u8"
+      }
+    ]
+  },
+  "akashvani-vijayawada": {
+    "fields": {
+      "country": "India",
+      "description": "837 kHz MW | Vijayawada, Andhra Pradesh, India | Telugu",
+      "frequency": "837 kHz MW",
+      "language": "Telugu",
+      "name": "Akashvani Vijayawada"
+    },
+    "metadata": {
+      "frequencyNote": "Existing Nabhavani display; current terrestrial assignment not independently verified."
+    },
+    "preferredStreams": [
+      {
+        "label": "Waves HLS candidate",
+        "url": "https://radio.wavespb.com/live/2d38e3dcb8d4e0a4/2d38e3dcb8d4e0a4.m3u8"
+      }
+    ]
+  },
+  "akashvani-vividh-bharati": {
+    "fields": {
+      "country": "India",
+      "description": "Akashvani | India | Hindi",
+      "frequency": "1188 kHz AM",
+      "language": "Hindi",
+      "name": "Vividh Bharati"
+    },
+    "metadata": {
+      "frequencyNote": "Existing Nabhavani display; current terrestrial assignment not independently verified."
+    },
+    "preferredStreams": [
+      {
+        "label": "HLS",
+        "url": "https://air.pc.cdn.bitgravity.com/air/live/pbaudio001/playlist.m3u8"
+      },
+      {
+        "label": "Waves HLS candidate",
+        "url": "https://radio.wavespb.com/live/146ed6ec6dea5a24/146ed6ec6dea5a24.m3u8"
+      }
+    ]
+  }
+}

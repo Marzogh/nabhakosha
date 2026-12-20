@@ -1,0 +1,45 @@
+name: Discover Radio Browser candidates
+on:
+  workflow_dispatch:
+    inputs:
+      countries:
+        description: Space-separated ISO country codes
+        type: string
+        default: AU NZ IN GB IE CA US FR DE NL CH AT SE NO FI DK IS IT ES PT JP KR TW HK SG MY ID TH VN PH LK BD NP PK BT ZA KE BR AR
+      limit:
+        description: Maximum entries per country (1-1000)
+        type: number
+        default: 100
+permissions:
+  contents: read
+jobs:
+  discover:
+    if: github.repository == 'Marzogh/nabhakosha' && github.ref == 'refs/heads/catalogue'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Retrieve candidate records
+        env:
+          COUNTRY_CODES: ${{ inputs.countries }}
+          MAX_ENTRIES: ${{ inputs.limit }}
+        shell: bash
+        run: |
+          read -r -a codes <<< "$COUNTRY_CODES"
+          python tools/radio_browser.py refresh --countries "${codes[@]}" --limit "$MAX_ENTRIES"
+      - name: Prepare review even after partial failure
+        if: always()
+        run: python tools/radio_browser.py review --output "$RUNNER_TEMP/candidate-review"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: radio-browser-candidates
+          path: |
+            catalogue/candidates/radio-browser/
+            ${{ runner.temp }}/candidate-review/
+          if-no-files-found: warn

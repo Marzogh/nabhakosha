@@ -1,0 +1,2541 @@
+{
+  "schemaVersion": 1,
+  "stations": [
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-abccountry",
+      "language": "English",
+      "name": "ABC Country",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/abccountry.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-abcjazz",
+      "language": "English",
+      "name": "ABC Jazz",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/abcjazz.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-abckids",
+      "language": "English",
+      "name": "ABC Kids Listen",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/abckids.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-classic2",
+      "language": "English",
+      "name": "ABC Classic 2",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/classic2.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-classicnsw",
+      "language": "English",
+      "name": "ABC Classic - New South Wales",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/classicnsw.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-classicnt",
+      "language": "English",
+      "name": "ABC Classic - Northern Territory",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/classicnt.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-classicqld",
+      "language": "English",
+      "name": "ABC Classic - Queensland",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/classicqld.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-classicsa",
+      "language": "English",
+      "name": "ABC Classic - South Australia",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/classicsa.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-classicvic",
+      "language": "English",
+      "name": "ABC Classic - Victoria",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/classicvic.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-classicwa",
+      "language": "English",
+      "name": "ABC Classic - Western Australia",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/classicwa.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-doublejnsw",
+      "language": "English",
+      "name": "Double J - New South Wales",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/doublejnsw.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-doublejnt",
+      "language": "English",
+      "name": "Double J - Northern Territory",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/doublejnt.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-doublejqld",
+      "language": "English",
+      "name": "Double J - Queensland",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/doublejqld.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-doublejsa",
+      "language": "English",
+      "name": "Double J - South Australia",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/doublejsa.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-doublejwa",
+      "language": "English",
+      "name": "Double J - Western Australia",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/doublejwa.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-itinerantone",
+      "language": "English",
+      "name": "ABC Itinerant 1",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/itinerantone.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-itinerantthree",
+      "language": "English",
+      "name": "ABC Itinerant 3",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/itinerantthree.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-itineranttwo",
+      "language": "English",
+      "name": "ABC Itinerant 2",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/itineranttwo.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localadelaide",
+      "language": "English",
+      "name": "ABC Radio Adelaide",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localadelaide.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localalicesprings",
+      "language": "English",
+      "name": "ABC Alice Springs",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localalicesprings.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localballarat",
+      "language": "English",
+      "name": "ABC Ballarat",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localballarat.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localbrokenhill",
+      "language": "English",
+      "name": "ABC Broken Hill",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localbrokenhill.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localcanberra",
+      "language": "English",
+      "name": "ABC Radio Canberra",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localcanberra.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localcapricornia",
+      "language": "English",
+      "name": "ABC Capricornia",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localcapricornia.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localcentralcoast",
+      "language": "English",
+      "name": "ABC Central Coast",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localcentralcoast.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localcentralvic",
+      "language": "English",
+      "name": "ABC Central Victoria",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localcentralvic.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localcentralwest",
+      "language": "English",
+      "name": "ABC Central West NSW",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localcentralwest.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localcoffscoast",
+      "language": "English",
+      "name": "ABC Coffs Coast",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localcoffscoast.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localdarwin",
+      "language": "English",
+      "name": "ABC Radio Darwin",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localdarwin.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localesperance",
+      "language": "English",
+      "name": "ABC Esperance",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localesperance.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localeyre",
+      "language": "English",
+      "name": "ABC Eyre Peninsula",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localeyre.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localfarnorth",
+      "language": "English",
+      "name": "ABC Far North Queensland",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localfarnorth.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localgippsland",
+      "language": "English",
+      "name": "ABC Gippsland",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localgippsland.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localgoldcoast",
+      "language": "English",
+      "name": "ABC Gold Coast",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localgoldcoast.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localgoldfields",
+      "language": "English",
+      "name": "ABC Goldfields",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localgoldfields.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localgoulburnmurray",
+      "language": "English",
+      "name": "ABC Goulburn Murray",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localgoulburnmurray.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localgreatsouthern",
+      "language": "English",
+      "name": "ABC Great Southern WA",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localgreatsouthern.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localhobart",
+      "language": "English",
+      "name": "ABC Radio Hobart",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localhobart.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localillawarra",
+      "language": "English",
+      "name": "ABC Illawarra",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localillawarra.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localkimberley",
+      "language": "English",
+      "name": "ABC Kimberley",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localkimberley.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localmelbourne",
+      "language": "English",
+      "name": "ABC Radio Melbourne",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localmelbourne.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localmidnorthcoast",
+      "language": "English",
+      "name": "ABC Mid North Coast",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localmidnorthcoast.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localmilduraswanhill",
+      "language": "English",
+      "name": "ABC Mildura-Swan Hill",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localmilduraswanhill.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localnewcastle",
+      "language": "English",
+      "name": "ABC Newcastle",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localnewcastle.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localnewengland",
+      "language": "English",
+      "name": "ABC New England North West",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localnewengland.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localnorthandwest",
+      "language": "English",
+      "name": "ABC North & West SA",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localnorthandwest.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localnorthcoast",
+      "language": "English",
+      "name": "ABC North Coast",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localnorthcoast.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localnorthqld",
+      "language": "English",
+      "name": "ABC North Queensland",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localnorthqld.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localnorthtas",
+      "language": "English",
+      "name": "ABC Northern Tasmania",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localnorthtas.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localnorthwest",
+      "language": "English",
+      "name": "ABC North West Queensland",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localnorthwest.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localperth",
+      "language": "English",
+      "name": "ABC Radio Perth",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localperth.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localpilbara",
+      "language": "English",
+      "name": "ABC Pilbara",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localpilbara.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localriverina",
+      "language": "English",
+      "name": "ABC Riverina",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localriverina.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localriverland",
+      "language": "English",
+      "name": "ABC Riverland",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localriverland.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localshepparton",
+      "language": "English",
+      "name": "ABC Shepparton",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localshepparton.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localsoutheastnsw",
+      "language": "English",
+      "name": "ABC South East NSW",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localsoutheastnsw.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localsoutheastsa",
+      "language": "English",
+      "name": "ABC South East SA",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localsoutheastsa.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localsouthqld",
+      "language": "English",
+      "name": "ABC Southern Queensland",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localsouthqld.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localsouthwestvic",
+      "language": "English",
+      "name": "ABC South West Victoria",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localsouthwestvic.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localsouthwestwa",
+      "language": "English",
+      "name": "ABC South West WA",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localsouthwestwa.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localsunshine",
+      "language": "English",
+      "name": "ABC Sunshine Coast",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localsunshine.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localsydney",
+      "language": "English",
+      "name": "ABC Radio Sydney",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localsydney.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localtropic",
+      "language": "English",
+      "name": "ABC Tropical North",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localtropic.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localupperhunter",
+      "language": "English",
+      "name": "ABC Upper Hunter",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localupperhunter.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localwesternplains",
+      "language": "English",
+      "name": "ABC Western Plains",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localwesternplains.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localwestqld",
+      "language": "English",
+      "name": "ABC Western Queensland",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localwestqld.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localwheatbelt",
+      "language": "English",
+      "name": "ABC Midwest & Wheatbelt",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localwheatbelt.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localwidebay",
+      "language": "English",
+      "name": "ABC Wide Bay",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localwidebay.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-localwimmera",
+      "language": "English",
+      "name": "ABC Wimmera",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localwimmera.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-newsradio",
+      "language": "English",
+      "name": "ABC NewsRadio",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/newsradio.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-raeng",
+      "language": "English",
+      "name": "ABC Radio Australia - English",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/raeng.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | Multilingual",
+      "frequency": "",
+      "id": "abc-ramulti",
+      "language": "Multilingual",
+      "name": "ABC Radio Australia - Multilingual",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/ramulti.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-sport",
+      "language": "English",
+      "name": "ABC Sport",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/sport.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-triplejhottest",
+      "language": "English",
+      "name": "triple j Hottest",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/triplejhottest.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-triplejnsw",
+      "language": "English",
+      "name": "triple j - New South Wales",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/triplejnsw.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-triplejnt",
+      "language": "English",
+      "name": "triple j - Northern Territory",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/triplejnt.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-triplejqld",
+      "language": "English",
+      "name": "triple j - Queensland",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/triplejqld.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-triplejsa",
+      "language": "English",
+      "name": "triple j - South Australia",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/triplejsa.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-triplejunearthed",
+      "language": "English",
+      "name": "triple j Unearthed",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/triplejunearthed.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "abc-triplejwa",
+      "language": "English",
+      "name": "triple j - Western Australia",
+      "streams": [
+        {
+          "label": "PLS candidate",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/triplejwa.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "102.1 MHz FM",
+      "id": "au-4zzz",
+      "language": "English",
+      "name": "4ZZZ",
+      "streams": [
+        {
+          "label": "Direct",
+          "url": "https://iheart.4zzz.org.au/4zzz"
+        },
+        {
+          "label": "AAC",
+          "url": "https://iheart.4zzz.org.au/live"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia | Arabic",
+      "frequency": "",
+      "id": "au-sbs-arabic",
+      "language": "Arabic",
+      "name": "SBS Arabic",
+      "streams": [
+        {
+          "label": "Icecast candidate",
+          "url": "http://sbs-ice.streamguys1.com/sbs-arabic"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia | Multilingual",
+      "frequency": "",
+      "id": "au-sbs-popasia",
+      "language": "Multilingual",
+      "name": "SBS PopAsia",
+      "streams": [
+        {
+          "label": "Icecast candidate",
+          "url": "http://sbs-ice.streamguys1.com/sbs-popasia"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia | Multilingual",
+      "frequency": "",
+      "id": "au-sbs-popdesi",
+      "language": "Multilingual",
+      "name": "SBS South Asian",
+      "streams": [
+        {
+          "label": "Icecast candidate",
+          "url": "http://sbs-ice.streamguys1.com/sbs-popdesi"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia | Multilingual",
+      "frequency": "",
+      "id": "au-sbs1",
+      "language": "Multilingual",
+      "name": "SBS Radio 1",
+      "streams": [
+        {
+          "label": "Icecast candidate",
+          "url": "http://sbs-ice.streamguys1.com/sbs1"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia | Multilingual",
+      "frequency": "",
+      "id": "au-sbs2",
+      "language": "Multilingual",
+      "name": "SBS Radio 2",
+      "streams": [
+        {
+          "label": "Icecast candidate",
+          "url": "http://sbs-ice.streamguys1.com/sbs2"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia | Multilingual",
+      "frequency": "",
+      "id": "au-sbs3",
+      "language": "Multilingual",
+      "name": "SBS Radio 3",
+      "streams": [
+        {
+          "label": "Icecast candidate",
+          "url": "http://sbs-ice.streamguys1.com/sbs3"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia",
+      "frequency": "",
+      "id": "au-sbschill",
+      "language": "",
+      "name": "SBS Chill",
+      "streams": [
+        {
+          "label": "HLS candidate",
+          "url": "https://sbs-hls.streamguys1.com/sbs-web/sbschill/playlist.m3u8?aw_0_1st.playerid=sbs-web"
+        },
+        {
+          "label": "Icecast candidate",
+          "url": "http://sbs-ice.streamguys1.com/sbschill"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-2ay_128",
+      "language": "English",
+      "name": "2AY",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/2ay_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-2cfm_128",
+      "language": "English",
+      "name": "Hit Central Coast",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/2cfm_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-2csf_32",
+      "language": "English",
+      "name": "Hit Coffs Coast",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/2csf_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-2day_128",
+      "language": "English",
+      "name": "2DayFM Sydney",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/2day_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-2gzf_32",
+      "language": "English",
+      "name": "Hit Central West",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/2gzf_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-2heart_128",
+      "language": "English",
+      "name": "Heart Sydney",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/2heart_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-2hearthits_128",
+      "language": "English",
+      "name": "Heart Hits Sydney",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/2hearthits_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-2mor_128",
+      "language": "English",
+      "name": "Edge FM 102.5",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/2mor_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-2qn_128",
+      "language": "English",
+      "name": "2QN",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/2qn_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-2ue_128",
+      "language": "English",
+      "name": "2UE",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/2ue_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3bdg_32",
+      "language": "English",
+      "name": "Hit Bendigo",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/3bdg_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3ccs_128",
+      "language": "English",
+      "name": "Mixx FM 106.3",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3ccs_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3cs_128",
+      "language": "English",
+      "name": "3CS",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3cs_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3ee_128",
+      "language": "English",
+      "name": "Magic 1278",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3ee_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3fox_128",
+      "language": "English",
+      "name": "The Fox Melbourne",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3fox_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3gv_128",
+      "language": "English",
+      "name": "Gold 1242",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3gv_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3ha_128",
+      "language": "English",
+      "name": "3HA",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3ha_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3heart_128",
+      "language": "English",
+      "name": "Heart Melbourne",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3heart_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3hearthits_128",
+      "language": "English",
+      "name": "Heart Hits Melbourne",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3hearthits_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3hfm_128",
+      "language": "English",
+      "name": "Mixx FM 88.9",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3hfm_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3mp_128",
+      "language": "English",
+      "name": "3MP",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3mp_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3ne_128",
+      "language": "English",
+      "name": "Star 92.1",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3ne_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3nnn_128",
+      "language": "English",
+      "name": "Edge FM 102.1",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3nnn_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3sh_128",
+      "language": "English",
+      "name": "3SH",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3sh_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3shi_128",
+      "language": "English",
+      "name": "Mixx FM 107.7",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3shi_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3sun_32",
+      "language": "English",
+      "name": "Hit Goulburn Valley",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/3sun_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3tfm_128",
+      "language": "English",
+      "name": "TRFM",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/3tfm_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3wm_128",
+      "language": "English",
+      "name": "3WM",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3wm_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3wwm_128",
+      "language": "English",
+      "name": "Mixx FM 101.3",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3wwm_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3yb_128",
+      "language": "English",
+      "name": "3YB FM",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3yb_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-3yfm_128",
+      "language": "English",
+      "name": "Coast FM",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/3yfm_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-480s_128",
+      "language": "English",
+      "name": "Triple M 80s Brisbane",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/480s_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-490s_128",
+      "language": "English",
+      "name": "Triple M 90s Brisbane",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/490s_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-4bbb_128",
+      "language": "English",
+      "name": "B105 Brisbane",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/4bbb_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-4cee_128",
+      "language": "English",
+      "name": "Hit Fraser Coast",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/4cee_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-4classicrock_128",
+      "language": "English",
+      "name": "Triple M Classic Rock Brisbane",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/4classicrock_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-4country_128",
+      "language": "English",
+      "name": "Triple M Country Brisbane",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/4country_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-4heart_128",
+      "language": "English",
+      "name": "Heart Brisbane",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/4heart_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-4hearthits_128",
+      "language": "English",
+      "name": "Heart Hits Brisbane",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/4hearthits_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-4hit_128",
+      "language": "English",
+      "name": "Hit Emerald",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/4hit_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-4hot_128",
+      "language": "English",
+      "name": "Hit Cairns",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/4hot_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-4mky_128",
+      "language": "English",
+      "name": "Hit Mackay and the Whitsundays",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/4mky_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-4rgd_128",
+      "language": "English",
+      "name": "Hit Darling Downs",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/4rgd_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-4rok_128",
+      "language": "English",
+      "name": "Hit Central Queensland",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/4rok_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-4sea_128",
+      "language": "English",
+      "name": "Sea FM Gold Coast",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/4sea_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-5heart_128",
+      "language": "English",
+      "name": "Heart Adelaide",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/5heart_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-5hearthits_128",
+      "language": "English",
+      "name": "Heart Hits Adelaide",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/5hearthits_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-5sef_32",
+      "language": "English",
+      "name": "SAFM Limestone Coast",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/5sef_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-5ssa_128",
+      "language": "English",
+      "name": "SAFM Adelaide",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/5ssa_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-6aay_32",
+      "language": "English",
+      "name": "Hit Albany",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/6aay_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-6car_32",
+      "language": "English",
+      "name": "Hit Carnarvon",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/6car_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-6cst_128",
+      "language": "English",
+      "name": "Coast FM 97.3",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/6cst_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-6ggg_32",
+      "language": "English",
+      "name": "Hit Geraldton",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/6ggg_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-6heart_128",
+      "language": "English",
+      "name": "Heart Perth",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/6heart_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-6hearthits_128",
+      "language": "English",
+      "name": "Heart Hits Perth",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/6hearthits_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-6hedb_32",
+      "language": "English",
+      "name": "Hit Broome",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/6hedb_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-6kar_32",
+      "language": "English",
+      "name": "Hit Goldfields",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/6kar_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-6mm_128",
+      "language": "English",
+      "name": "The Wave 91.7",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/6mm_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-6nam_32",
+      "language": "English",
+      "name": "Hit Great Southern",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/6nam_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-6red_32",
+      "language": "English",
+      "name": "Hit Karratha",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/6red_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-6sea_32",
+      "language": "English",
+      "name": "Hit Esperance",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/6sea_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-760shits_128",
+      "language": "English",
+      "name": "Heart 60s",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa46.scastream.com.au/760shits_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "",
+      "id": "au-sca-7ttt_128",
+      "language": "English",
+      "name": "Hit Hobart",
+      "streams": [
+        {
+          "label": "Direct stream candidate",
+          "url": "https://sa47.scastream.com.au/7ttt_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Australia | English",
+      "frequency": "DAB+",
+      "id": "au-zed-digital",
+      "language": "English",
+      "name": "Zed Digital",
+      "streams": [
+        {
+          "label": "Direct",
+          "url": "https://iheart.4zzz.org.au/zed-digital"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-1xtra",
+      "language": "English",
+      "name": "BBC Radio 1Xtra",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_92079267/live/ww/bbc_1xtra/bbc_1xtra.isml/bbc_1xtra-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-6music",
+      "language": "English",
+      "name": "BBC Radio 6 Music",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_81827798/live/ww/bbc_6music/bbc_6music.isml/bbc_6music-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-asian-network",
+      "language": "English",
+      "name": "BBC Asian Network",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_22108647/live/ww/bbc_asian_network/bbc_asian_network.isml/bbc_asian_network-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-radio-five-live",
+      "language": "English",
+      "name": "BBC Radio 5 Live",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_89021708/live/ww/bbc_radio_five_live/bbc_radio_five_live.isml/bbc_radio_five_live-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-radio-four-extra",
+      "language": "English",
+      "name": "BBC Radio 4 Extra",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_26173715/live/ww/bbc_radio_four_extra/bbc_radio_four_extra.isml/bbc_radio_four_extra-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-radio-fourfm",
+      "language": "English",
+      "name": "BBC Radio 4",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_55057080/live/ww/bbc_radio_fourfm/bbc_radio_fourfm.isml/bbc_radio_fourfm-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-radio-one",
+      "language": "English",
+      "name": "BBC Radio 1",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_01505109/live/ww/bbc_radio_one/bbc_radio_one.isml/bbc_radio_one-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-radio-one-anthems",
+      "language": "English",
+      "name": "BBC Radio 1 Anthems",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_11351741/live/ww/bbc_radio_one_anthems/bbc_radio_one_anthems.isml/bbc_radio_one_anthems-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-radio-one-dance",
+      "language": "English",
+      "name": "BBC Radio 1 Dance",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_62063831/live/ww/bbc_radio_one_dance/bbc_radio_one_dance.isml/bbc_radio_one_dance-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-radio-three",
+      "language": "English",
+      "name": "BBC Radio 3",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_23461179/live/ww/bbc_radio_three/bbc_radio_three.isml/bbc_radio_three-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-radio-three-unwind",
+      "language": "English",
+      "name": "BBC Radio 3 Unwind",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_30624046/live/ww/bbc_radio_three_unwind/bbc_radio_three_unwind.isml/bbc_radio_three_unwind-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-radio-two",
+      "language": "English",
+      "name": "BBC Radio 2",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_74208725/live/ww/bbc_radio_two/bbc_radio_two.isml/bbc_radio_two-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "United Kingdom",
+      "description": "United Kingdom | English",
+      "frequency": "",
+      "id": "bbc-world-service",
+      "language": "English",
+      "name": "BBC World Service",
+      "streams": [
+        {
+          "label": "HLS 320 kbps candidate",
+          "url": "https://as-hls-ww-live.akamaized.net/pool_87948813/live/ww/bbc_world_service/bbc_world_service.isml/bbc_world_service-audio=320000.norewind.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "Germany",
+      "description": "Germany | German",
+      "frequency": "",
+      "id": "dlf-deutschlandfunk",
+      "language": "German",
+      "name": "Deutschlandfunk",
+      "streams": [
+        {
+          "label": "MP3 128 kbps",
+          "url": "https://st01.sslstream.dlf.de/dlf/01/128/mp3/stream.mp3?aggregator=web"
+        },
+        {
+          "label": "AAC 192 kbps",
+          "url": "https://st01.sslstream.dlf.de/dlf/01/high/aac/stream.aac?aggregator=web"
+        }
+      ]
+    },
+    {
+      "country": "Germany",
+      "description": "Germany | German",
+      "frequency": "",
+      "id": "dlf-dokumente",
+      "language": "German",
+      "name": "Deutschlandfunk Dokumente und Debatten",
+      "streams": [
+        {
+          "label": "MP3 128 kbps",
+          "url": "https://st04.sslstream.dlf.de/dlf/04/128/mp3/stream.mp3?aggregator=web"
+        },
+        {
+          "label": "AAC 192 kbps",
+          "url": "https://st04.sslstream.dlf.de/dlf/04/high/aac/stream.aac?aggregator=web"
+        }
+      ]
+    },
+    {
+      "country": "Germany",
+      "description": "Germany | German",
+      "frequency": "",
+      "id": "dlf-kultur",
+      "language": "German",
+      "name": "Deutschlandfunk Kultur",
+      "streams": [
+        {
+          "label": "MP3 128 kbps",
+          "url": "https://st02.sslstream.dlf.de/dlf/02/128/mp3/stream.mp3?aggregator=web"
+        },
+        {
+          "label": "AAC 192 kbps",
+          "url": "https://st02.sslstream.dlf.de/dlf/02/high/aac/stream.aac?aggregator=web"
+        }
+      ]
+    },
+    {
+      "country": "Germany",
+      "description": "Germany | German",
+      "frequency": "",
+      "id": "dlf-nova",
+      "language": "German",
+      "name": "Deutschlandfunk Nova",
+      "streams": [
+        {
+          "label": "MP3 128 kbps",
+          "url": "https://st03.sslstream.dlf.de/dlf/03/128/mp3/stream.mp3?aggregator=web"
+        },
+        {
+          "label": "AAC 192 kbps",
+          "url": "https://st03.sslstream.dlf.de/dlf/03/high/aac/stream.aac?aggregator=web"
+        }
+      ]
+    },
+    {
+      "country": "New Zealand",
+      "description": "New Zealand | English",
+      "frequency": "",
+      "id": "rnz-concert",
+      "language": "English",
+      "name": "RNZ Concert",
+      "streams": [
+        {
+          "label": "MP3",
+          "url": "http://radionz-ice.streamguys.com/concert.mp3"
+        }
+      ]
+    },
+    {
+      "country": "New Zealand",
+      "description": "New Zealand | English",
+      "frequency": "",
+      "id": "rnz-international",
+      "language": "English",
+      "name": "RNZ Pacific",
+      "streams": [
+        {
+          "label": "MP3",
+          "url": "http://radionz-ice.streamguys.com/international.mp3"
+        }
+      ]
+    },
+    {
+      "country": "New Zealand",
+      "description": "New Zealand | English",
+      "frequency": "",
+      "id": "rnz-national",
+      "language": "English",
+      "name": "RNZ National",
+      "streams": [
+        {
+          "label": "MP3",
+          "url": "http://radionz-ice.streamguys.com/national.mp3"
+        }
+      ]
+    },
+    {
+      "country": "New Zealand",
+      "description": "New Zealand | English",
+      "frequency": "",
+      "id": "rnz-parliament",
+      "language": "English",
+      "name": "RNZ Parliament",
+      "streams": [
+        {
+          "label": "MP3",
+          "url": "http://radionz-ice.streamguys.com/parliament.mp3"
+        }
+      ]
+    },
+    {
+      "country": "Ireland",
+      "description": "Ireland | English",
+      "frequency": "",
+      "id": "rte-2fm",
+      "language": "English",
+      "name": "RTÉ 2fm",
+      "streams": [
+        {
+          "label": "HLS",
+          "url": "https://www.rte.ie/manifests/2fm.m3u8"
+        },
+        {
+          "label": "M3U",
+          "url": "https://www.rte.ie/manifests/2fm.m3u"
+        }
+      ]
+    },
+    {
+      "country": "Ireland",
+      "description": "Ireland | English",
+      "frequency": "",
+      "id": "rte-gold",
+      "language": "English",
+      "name": "RTÉ Gold",
+      "streams": [
+        {
+          "label": "HLS",
+          "url": "https://www.rte.ie/manifests/gold.m3u8"
+        },
+        {
+          "label": "M3U",
+          "url": "https://www.rte.ie/manifests/gold.m3u"
+        }
+      ]
+    },
+    {
+      "country": "Ireland",
+      "description": "Ireland | English",
+      "frequency": "",
+      "id": "rte-lyric",
+      "language": "English",
+      "name": "RTÉ lyric FM",
+      "streams": [
+        {
+          "label": "HLS",
+          "url": "https://www.rte.ie/manifests/lyric.m3u8"
+        },
+        {
+          "label": "M3U",
+          "url": "https://www.rte.ie/manifests/lyric.m3u"
+        }
+      ]
+    },
+    {
+      "country": "Ireland",
+      "description": "Ireland | English",
+      "frequency": "",
+      "id": "rte-radio1",
+      "language": "English",
+      "name": "RTÉ Radio 1",
+      "streams": [
+        {
+          "label": "HLS",
+          "url": "https://www.rte.ie/manifests/radio1.m3u8"
+        },
+        {
+          "label": "M3U",
+          "url": "https://www.rte.ie/manifests/radio1.m3u"
+        }
+      ]
+    },
+    {
+      "country": "Ireland",
+      "description": "Ireland | Irish",
+      "frequency": "",
+      "id": "rte-rnag",
+      "language": "Irish",
+      "name": "RTÉ Raidió na Gaeltachta",
+      "streams": [
+        {
+          "label": "HLS",
+          "url": "https://www.rte.ie/manifests/rnag.m3u8"
+        },
+        {
+          "label": "M3U",
+          "url": "https://www.rte.ie/manifests/rnag.m3u"
+        }
+      ]
+    }
+  ]
+}

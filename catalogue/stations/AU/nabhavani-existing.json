@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "stations": [
+    {
+      "country": "Australia",
+      "description": "612 AM | Brisbane, Australia",
+      "frequency": "612 kHz AM",
+      "id": "abc-brisbane",
+      "language": "English",
+      "name": "ABC Radio Brisbane",
+      "streams": [
+        {
+          "label": "Primary PLS",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/localbrisbane.pls"
+        },
+        {
+          "label": "Alternative HLS",
+          "url": "https://streaming.abc-cdn.net.au/audio/hls/localbrisbane.m3u8"
+        },
+        {
+          "label": "Original HLS candidate",
+          "url": "https://mediaserviceslive.akamaized.net/hls/live/2038304/localbrisbane/masterhq.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Queensland feed | Australia | English",
+      "frequency": "792 kHz AM",
+      "id": "abc-rn-queensland",
+      "language": "English",
+      "name": "ABC Radio National - Queensland",
+      "streams": [
+        {
+          "label": "Queensland PLS",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/rnqld.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "1116 AM | Brisbane, Australia",
+      "frequency": "1116 kHz AM",
+      "id": "4bh-brisbane",
+      "language": "English",
+      "name": "4BH Classic Hits",
+      "streams": [
+        {
+          "label": "Primary HLS",
+          "url": "https://sa46.scastream.com.au/live/4bh_128.stream/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "New South Wales feed | Australia | English",
+      "frequency": "576 kHz AM",
+      "id": "abc-rn-new-south-wales",
+      "language": "English",
+      "name": "ABC Radio National - New South Wales",
+      "streams": [
+        {
+          "label": "New South Wales PLS",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/rnnsw.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Victoria feed | Australia | English",
+      "frequency": "621 kHz AM",
+      "id": "abc-rn-victoria",
+      "language": "English",
+      "name": "ABC Radio National - Victoria",
+      "streams": [
+        {
+          "label": "Victoria PLS",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/rnvic.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "South Australia feed | Australia | English",
+      "frequency": "729 kHz AM",
+      "id": "abc-rn-south-australia",
+      "language": "English",
+      "name": "ABC Radio National - South Australia",
+      "streams": [
+        {
+          "label": "South Australia PLS",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/rnsa.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Western Australia feed | Australia | English",
+      "frequency": "103.3 MHz FM",
+      "id": "abc-rn-western-australia",
+      "language": "English",
+      "name": "ABC Radio National - Western Australia",
+      "streams": [
+        {
+          "label": "Western Australia PLS",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/rnwa.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Tasmania feed | Australia | English",
+      "frequency": "585 kHz AM",
+      "id": "abc-rn-tasmania",
+      "language": "English",
+      "name": "ABC Radio National - Tasmania",
+      "streams": [
+        {
+          "label": "Tasmania PLS",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/rntas.pls"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Northern Territory feed | Australia | English",
+      "frequency": "657 kHz AM",
+      "id": "abc-rn-northern-territory",
+      "language": "English",
+      "name": "ABC Radio National - Northern Territory",
+      "streams": [
+        {
+          "label": "Northern Territory PLS",
+          "url": "https://streaming.abc-cdn.net.au/audio/ice/rnnt.pls"
+        }
+      ]
+    }
+  ]
+}
