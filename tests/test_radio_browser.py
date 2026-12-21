@@ -88,7 +88,11 @@ class AdapterTest(unittest.TestCase):
 
     def test_curated_candidates(self):
         d,r=rb.review(self.root)
-        self.assertEqual(len(d['stations']),178)
+        curated = n.read(self.root / 'catalogue/candidates/curated.json')
+        expected_ids = {station['id'] for station in curated['stations']}
+        self.assertTrue(expected_ids)
+        self.assertEqual({station['id'] for station in d['stations']}, expected_ids)
+        self.assertEqual(set(r), expected_ids)
         self.assertTrue(all(x['source']['playbackStatus']=='untested' for x in r.values()))
         published,_,_,_=n.collect(self.root)
         self.assertFalse(set(r)&{s['id'] for s in published['stations']})

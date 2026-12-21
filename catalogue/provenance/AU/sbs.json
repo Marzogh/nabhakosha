@@ -1,0 +1,57 @@
+{
+  "au-sbs-arabic": {
+    "broadcasterUrl": "https://www.sbs.com.au/audio/radio",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "third-party direct URL list",
+    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
+  },
+  "au-sbs-popasia": {
+    "broadcasterUrl": "https://www.sbs.com.au/audio/radio",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "third-party direct URL list",
+    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
+  },
+  "au-sbs-popdesi": {
+    "broadcasterUrl": "https://www.sbs.com.au/audio/radio",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "third-party direct URL list",
+    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
+  },
+  "au-sbs1": {
+    "broadcasterUrl": "https://www.sbs.com.au/audio/radio",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "third-party direct URL list",
+    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
+  },
+  "au-sbs2": {
+    "broadcasterUrl": "https://www.sbs.com.au/audio/radio",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "third-party direct URL list",
+    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
+  },
+  "au-sbs3": {
+    "broadcasterUrl": "https://www.sbs.com.au/audio/radio",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "third-party direct URL list",
+    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
+  },
+  "au-sbs4": {
+    "broadcasterUrl": "https://www.sbs.com.au/audio/radio",
+    "countryCode": "AU",
+    "sourceType": "broadcaster-published",
+    "sourceUrl": "https://www.sbs.com.au/audio/radio"
+  },
+  "au-sbschill": {
+    "broadcasterUrl": "https://www.sbs.com.au/audio/radio",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "third-party direct URL list",
+    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
+  }
+}

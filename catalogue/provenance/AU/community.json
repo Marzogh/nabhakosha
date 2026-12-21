@@ -1,0 +1,29 @@
+{
+  "au-4zzz": {
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "broadcaster-published",
+    "sourceUrl": "https://4zzz.org.au/listen-online"
+  },
+  "au-fbi-radio": {
+    "countryCode": "AU",
+    "sourceType": "broadcaster-published",
+    "sourceUrl": "https://www.fbi.radio/"
+  },
+  "au-pbs-fm": {
+    "countryCode": "AU",
+    "sourceType": "broadcaster-published",
+    "sourceUrl": "https://www.pbsfm.org.au/news/how-listen-pbs"
+  },
+  "au-triple-r": {
+    "countryCode": "AU",
+    "sourceType": "broadcaster-published",
+    "sourceUrl": "https://www.rrr.org.au/streaming-apps"
+  },
+  "au-zed-digital": {
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "broadcaster-published",
+    "sourceUrl": "https://4zzz.org.au/listen-online"
+  }
+}

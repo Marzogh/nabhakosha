@@ -1,0 +1,443 @@
+{
+  "abc-abccountry": {
+    "broadcasterUrl": "https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-abcjazz": {
+    "broadcasterUrl": "https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-abckids": {
+    "broadcasterUrl": "https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-classic2": {
+    "broadcasterUrl": "https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-classicqld": {
+    "broadcasterUrl": "https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-doublejqld": {
+    "broadcasterUrl": "https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localadelaide": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localalicesprings": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localballarat": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localbrokenhill": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localcanberra": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localcapricornia": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localcentralcoast": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localcentralvic": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localcentralwest": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localcoffscoast": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localdarwin": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localesperance": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localeyre": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localfarnorth": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localgippsland": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localgoldcoast": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localgoldfields": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localgoulburnmurray": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localgreatsouthern": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localhobart": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localillawarra": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localkimberley": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localmelbourne": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localmidnorthcoast": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localmilduraswanhill": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localnewcastle": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localnewengland": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localnorthandwest": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localnorthcoast": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localnorthqld": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localnorthtas": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localnorthwest": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localperth": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localpilbara": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localriverina": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localriverland": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localshepparton": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localsoutheastnsw": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localsoutheastsa": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localsouthqld": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localsouthwestvic": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localsouthwestwa": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localsunshine": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localsydney": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localtropic": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localupperhunter": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localwesternplains": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localwestqld": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localwheatbelt": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localwidebay": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-localwimmera": {
+    "broadcasterUrl": "https://www.abc.net.au/local",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-newsradio": {
+    "broadcasterUrl": "https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-raeng": {
+    "broadcasterUrl": "https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-sport": {
+    "broadcasterUrl": "https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-triplejhottest": {
+    "broadcasterUrl": "https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-triplejqld": {
+    "broadcasterUrl": "https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  },
+  "abc-triplejunearthed": {
+    "broadcasterUrl": "https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app",
+    "countryCode": "AU",
+    "retrievedDate": "2026-12-15",
+    "sourceType": "community-reported direct broadcaster URL",
+    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
+  }
+}

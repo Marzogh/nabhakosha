@@ -1,32 +1,4 @@
 {
-  "abc-abccountry": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-abcjazz": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-abckids": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-classic2": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
   "abc-classicnsw": {
     "countryCode": "AU",
     "playbackStatus": "untested",
@@ -35,13 +7,6 @@
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
   },
   "abc-classicnt": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-classicqld": {
     "countryCode": "AU",
     "playbackStatus": "untested",
     "retrievedDate": "2026-12-15",
@@ -83,13 +48,6 @@
     "sourceType": "community-reported direct broadcaster URL",
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
   },
-  "abc-doublejqld": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
   "abc-doublejsa": {
     "countryCode": "AU",
     "playbackStatus": "untested",
@@ -125,392 +83,7 @@
     "sourceType": "community-reported direct broadcaster URL",
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
   },
-  "abc-localadelaide": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localalicesprings": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localballarat": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localbrokenhill": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localcanberra": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localcapricornia": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localcentralcoast": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localcentralvic": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localcentralwest": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localcoffscoast": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localdarwin": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localesperance": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localeyre": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localfarnorth": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localgippsland": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localgoldcoast": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localgoldfields": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localgoulburnmurray": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localgreatsouthern": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localhobart": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localillawarra": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localkimberley": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localmelbourne": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localmidnorthcoast": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localmilduraswanhill": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localnewcastle": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localnewengland": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localnorthandwest": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localnorthcoast": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localnorthqld": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localnorthtas": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localnorthwest": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localperth": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localpilbara": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localriverina": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localriverland": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localshepparton": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localsoutheastnsw": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localsoutheastsa": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localsouthqld": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localsouthwestvic": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localsouthwestwa": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localsunshine": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localsydney": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localtropic": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localupperhunter": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localwesternplains": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localwestqld": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localwheatbelt": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localwidebay": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-localwimmera": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-newsradio": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-raeng": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
   "abc-ramulti": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-sport": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-triplejhottest": {
     "countryCode": "AU",
     "playbackStatus": "untested",
     "retrievedDate": "2026-12-15",
@@ -531,21 +104,7 @@
     "sourceType": "community-reported direct broadcaster URL",
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
   },
-  "abc-triplejqld": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
   "abc-triplejsa": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "abc-triplejunearthed": {
     "countryCode": "AU",
     "playbackStatus": "untested",
     "retrievedDate": "2026-12-15",
@@ -559,91 +118,7 @@
     "sourceType": "community-reported direct broadcaster URL",
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
   },
-  "au-4zzz": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "broadcaster-published",
-    "sourceUrl": "https://4zzz.org.au/listen-online"
-  },
-  "au-sbs-arabic": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "third-party direct URL list",
-    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
-  },
-  "au-sbs-popasia": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "third-party direct URL list",
-    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
-  },
-  "au-sbs-popdesi": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "third-party direct URL list",
-    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
-  },
-  "au-sbs1": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "third-party direct URL list",
-    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
-  },
-  "au-sbs2": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "third-party direct URL list",
-    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
-  },
-  "au-sbs3": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "third-party direct URL list",
-    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
-  },
-  "au-sbschill": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "third-party direct URL list",
-    "sourceUrl": "https://gist.github.com/coxa1313/640da2145965ad04ba194a70d1b18c8a"
-  },
   "au-sca-2ay_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-2cfm_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-2csf_32": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-2day_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-2gzf_32": {
     "countryCode": "AU",
     "playbackStatus": "untested",
     "retrievedDate": "2026-12-15",
@@ -685,13 +160,6 @@
     "sourceType": "community-reported direct broadcaster URL",
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
   },
-  "au-sca-3bdg_32": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
   "au-sca-3ccs_128": {
     "countryCode": "AU",
     "playbackStatus": "untested",
@@ -707,13 +175,6 @@
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
   },
   "au-sca-3ee_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-3fox_128": {
     "countryCode": "AU",
     "playbackStatus": "untested",
     "retrievedDate": "2026-12-15",
@@ -790,13 +251,6 @@
     "sourceType": "community-reported direct broadcaster URL",
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
   },
-  "au-sca-3sun_32": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
   "au-sca-3tfm_128": {
     "countryCode": "AU",
     "playbackStatus": "untested",
@@ -846,20 +300,6 @@
     "sourceType": "community-reported direct broadcaster URL",
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
   },
-  "au-sca-4bbb_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-4cee_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
   "au-sca-4classicrock_128": {
     "countryCode": "AU",
     "playbackStatus": "untested",
@@ -888,48 +328,6 @@
     "sourceType": "community-reported direct broadcaster URL",
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
   },
-  "au-sca-4hit_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-4hot_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-4mky_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-4rgd_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-4rok_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-4sea_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
   "au-sca-5heart_128": {
     "countryCode": "AU",
     "playbackStatus": "untested",
@@ -944,42 +342,7 @@
     "sourceType": "community-reported direct broadcaster URL",
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
   },
-  "au-sca-5sef_32": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-5ssa_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-6aay_32": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-6car_32": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
   "au-sca-6cst_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-6ggg_32": {
     "countryCode": "AU",
     "playbackStatus": "untested",
     "retrievedDate": "2026-12-15",
@@ -1000,42 +363,7 @@
     "sourceType": "community-reported direct broadcaster URL",
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
   },
-  "au-sca-6hedb_32": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-6kar_32": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
   "au-sca-6mm_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-6nam_32": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-6red_32": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-6sea_32": {
     "countryCode": "AU",
     "playbackStatus": "untested",
     "retrievedDate": "2026-12-15",
@@ -1048,20 +376,6 @@
     "retrievedDate": "2026-12-15",
     "sourceType": "community-reported direct broadcaster URL",
     "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-sca-7ttt_128": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "community-reported direct broadcaster URL",
-    "sourceUrl": "https://forums.mediaspy.org/t/internet-radio-apps-devices/12372?page=18"
-  },
-  "au-zed-digital": {
-    "countryCode": "AU",
-    "playbackStatus": "untested",
-    "retrievedDate": "2026-12-15",
-    "sourceType": "broadcaster-published",
-    "sourceUrl": "https://4zzz.org.au/listen-online"
   },
   "bbc-1xtra": {
     "countryCode": "GB",

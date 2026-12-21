@@ -80,7 +80,7 @@ Use `--limit 5` to test a small initial set. The decoder resolves ordinary PLS/M
 
 ## Discover additional stations
 
-The initial discovery collection contains 178 sourced candidates (152 Australia, 13 United Kingdom, 5 Ireland, 4 Germany, 4 New Zealand). See `catalogue/candidates/curated-provenance.json` for sources. These are not verified playable streams. The nine Australian stations from the supplied Nabhavani catalogue are already in the published input tree. Four existing Indian station IDs and display fields are mapped to their corresponding Akashvani entries.
+The Australian catalogue inputs are under `catalogue/stations/AU/`. Curated candidates awaiting review are under `catalogue/candidates/`, with source links in `curated-provenance.json`. Four existing Indian station IDs and display fields are mapped to their corresponding Akashvani entries.
 
 The Radio Browser adapter is independent of the Akashvani synchronisation. It retrieves up to 100 working-reported entries per country by default, across 39 configured countries. It uses DNS mirror discovery and failover, and stores a separate last successful candidate snapshot for each country. Radio Browser's `lastcheckok` is a third-party check; it does not establish playback from Australia. A failed country refresh leaves the prior snapshot unchanged and exits nonzero if any requested country failed. Increase the limit to deepen a country search (maximum 1000 per request). The default list is a starting collection, not an exhaustive worldwide import.
 

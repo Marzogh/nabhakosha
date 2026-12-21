@@ -14,7 +14,12 @@ Nabhakosha assigns stable station IDs and transforms the directory into Nabhavan
 
 ## Manually maintained records
 
-Australian and other independent sources can be added under `catalogue/stations/`. Each source file should contain public audio endpoint information with a documented origin. Keep source attribution in this file as sources are added. No Australian station ID or URL is inferred by this rebuild.
+Australian stations are maintained under `catalogue/stations/AU/`. The original Nabhavani entries retain their existing IDs and streams. Additional files group stations by broadcaster or service type, with individual source references in the matching files under `catalogue/provenance/AU/`.
+
+- ABC metro and regional services are listed at [ABC Local](https://www.abc.net.au/local). National services are listed by [ABC Listen](https://help.abc.net.au/hc/en-us/articles/360001145555-What-ABC-radio-stations-are-available-in-the-ABC-listen-app). The station records retain the source of the direct playlists.
+- SBS lists all eight services, including SBS Radio 4 (PopLatino), at [SBS Audio](https://www.sbs.com.au/audio/radio).
+- Southern Cross Austereo service names and markets are cross-checked against the [Hit Network station list](https://play.listnr.com/network/hit/radio-stations).
+- Community station endpoints come from [4ZZZ](https://4zzz.org.au/listen-online), [Triple R](https://www.rrr.org.au/streaming-apps), [PBS](https://www.pbsfm.org.au/news/how-listen-pbs), and [FBi Radio](https://www.fbi.radio/).
 
 ## Local enrichment
 
@@ -32,4 +37,4 @@ Radio Browser (https://www.radio-browser.info/) publishes community-collected st
 
 The supplied Nabhavani station schema ZIP is the source for nine existing Australian entries and the four existing Akashvani display records. Existing frequencies are preserved as supplied; current terrestrial assignments have not been independently verified.
 
-The additional candidate list carries per-record source URLs in `catalogue/candidates/curated-provenance.json`. Community-reported direct URLs are candidates, not authoritative broadcaster confirmations. RNZ and RTÉ references may require rechecking in a normal browser. The BBC and commercial radio entries in particular need geographical and service-identity review. The eight SBS services currently listed at https://www.sbs.com.au/audio/radio include Radio 4 (PopLatino); its stream is not in the initial seven SBS candidate records because a direct URL was not verified. No complete network coverage is claimed.
+The additional candidate list carries per-record source URLs in `catalogue/candidates/curated-provenance.json`. Community-reported direct URLs are candidates, not authoritative broadcaster confirmations. RNZ and RTÉ references may require rechecking in a normal browser. The BBC and commercial radio entries in particular need geographical and service-identity review.

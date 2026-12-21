@@ -1,0 +1,369 @@
+{
+  "schemaVersion": 1,
+  "stations": [
+    {
+      "country": "Australia",
+      "description": "New South Wales | Australia",
+      "frequency": "",
+      "id": "au-sca-2cfm_128",
+      "language": "English",
+      "name": "Hit Central Coast",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/2cfm_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "New South Wales | Australia",
+      "frequency": "",
+      "id": "au-sca-2csf_32",
+      "language": "English",
+      "name": "Hit Coffs Coast",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/2csf_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "New South Wales | Australia",
+      "frequency": "",
+      "id": "au-sca-2day_128",
+      "language": "English",
+      "name": "2DayFM Sydney",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa46.scastream.com.au/2day_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "New South Wales | Australia",
+      "frequency": "",
+      "id": "au-sca-2gzf_32",
+      "language": "English",
+      "name": "Hit Central West",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/2gzf_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Victoria | Australia",
+      "frequency": "",
+      "id": "au-sca-3bdg_32",
+      "language": "English",
+      "name": "Hit Bendigo",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/3bdg_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Victoria | Australia",
+      "frequency": "",
+      "id": "au-sca-3fox_128",
+      "language": "English",
+      "name": "The Fox Melbourne",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa46.scastream.com.au/3fox_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Victoria | Australia",
+      "frequency": "",
+      "id": "au-sca-3sun_32",
+      "language": "English",
+      "name": "Hit Goulburn Valley",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/3sun_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Queensland | Australia",
+      "frequency": "",
+      "id": "au-sca-4bbb_128",
+      "language": "English",
+      "name": "B105 Brisbane",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/4bbb_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Queensland | Australia",
+      "frequency": "",
+      "id": "au-sca-4cee_128",
+      "language": "English",
+      "name": "Hit Fraser Coast",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/4cee_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Queensland | Australia",
+      "frequency": "",
+      "id": "au-sca-4hit_128",
+      "language": "English",
+      "name": "Hit Emerald",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/4hit_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Queensland | Australia",
+      "frequency": "",
+      "id": "au-sca-4hot_128",
+      "language": "English",
+      "name": "Hit Cairns",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/4hot_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Queensland | Australia",
+      "frequency": "",
+      "id": "au-sca-4mky_128",
+      "language": "English",
+      "name": "Hit Mackay and the Whitsundays",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/4mky_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Queensland | Australia",
+      "frequency": "",
+      "id": "au-sca-4rgd_128",
+      "language": "English",
+      "name": "Hit Darling Downs",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/4rgd_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Queensland | Australia",
+      "frequency": "",
+      "id": "au-sca-4rok_128",
+      "language": "English",
+      "name": "Hit Central Queensland",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/4rok_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Queensland | Australia",
+      "frequency": "",
+      "id": "au-sca-4sea_128",
+      "language": "English",
+      "name": "Sea FM Gold Coast",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/4sea_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "South Australia | Australia",
+      "frequency": "",
+      "id": "au-sca-5sef_32",
+      "language": "English",
+      "name": "SAFM Limestone Coast",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/5sef_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "South Australia | Australia",
+      "frequency": "",
+      "id": "au-sca-5ssa_128",
+      "language": "English",
+      "name": "SAFM Adelaide",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/5ssa_128"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Western Australia | Australia",
+      "frequency": "",
+      "id": "au-sca-6aay_32",
+      "language": "English",
+      "name": "Hit Albany",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/6aay_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Western Australia | Australia",
+      "frequency": "",
+      "id": "au-sca-6car_32",
+      "language": "English",
+      "name": "Hit Carnarvon",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa46.scastream.com.au/6car_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Western Australia | Australia",
+      "frequency": "",
+      "id": "au-sca-6ggg_32",
+      "language": "English",
+      "name": "Hit Geraldton",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa46.scastream.com.au/6ggg_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Western Australia | Australia",
+      "frequency": "",
+      "id": "au-sca-6hedb_32",
+      "language": "English",
+      "name": "Hit Broome",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa46.scastream.com.au/6hedb_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Western Australia | Australia",
+      "frequency": "",
+      "id": "au-sca-6kar_32",
+      "language": "English",
+      "name": "Hit Goldfields",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/6kar_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Western Australia | Australia",
+      "frequency": "",
+      "id": "au-sca-6nam_32",
+      "language": "English",
+      "name": "Hit Great Southern",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/6nam_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Western Australia | Australia",
+      "frequency": "",
+      "id": "au-sca-6red_32",
+      "language": "English",
+      "name": "Hit Karratha",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa46.scastream.com.au/6red_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Western Australia | Australia",
+      "frequency": "",
+      "id": "au-sca-6sea_32",
+      "language": "English",
+      "name": "Hit Esperance",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/6sea_32"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Tasmania | Australia",
+      "frequency": "",
+      "id": "au-sca-7ttt_128",
+      "language": "English",
+      "name": "Hit Hobart",
+      "streams": [
+        {
+          "label": "Direct stream",
+          "url": "https://sa47.scastream.com.au/7ttt_128"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "stations": [
+    {
+      "country": "Australia",
+      "description": "Community radio | Brisbane, Queensland",
+      "frequency": "102.1 MHz FM",
+      "id": "au-4zzz",
+      "language": "English",
+      "name": "4ZZZ",
+      "streams": [
+        {
+          "label": "Direct",
+          "url": "https://iheart.4zzz.org.au/4zzz"
+        },
+        {
+          "label": "AAC",
+          "url": "https://iheart.4zzz.org.au/live"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Independent community radio | Sydney, New South Wales",
+      "frequency": "94.5 MHz FM",
+      "id": "au-fbi-radio",
+      "language": "English",
+      "name": "FBi Radio",
+      "streams": [
+        {
+          "label": "Live stream",
+          "url": "https://streamer.fbiradio.com/stream"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Community music radio | Melbourne, Victoria",
+      "frequency": "106.7 MHz FM",
+      "id": "au-pbs-fm",
+      "language": "English",
+      "name": "PBS 106.7FM",
+      "streams": [
+        {
+          "label": "HLS",
+          "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/3PBS_FMAAC.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Independent community radio | Melbourne, Victoria",
+      "frequency": "102.7 MHz FM",
+      "id": "au-triple-r",
+      "language": "English",
+      "name": "Triple R",
+      "streams": [
+        {
+          "label": "MP3",
+          "url": "https://ondemand.rrr.org.au/stream/ws-mq.m3u"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "Community radio | Brisbane, Queensland",
+      "frequency": "DAB+",
+      "id": "au-zed-digital",
+      "language": "English",
+      "name": "Zed Digital",
+      "streams": [
+        {
+          "label": "Direct",
+          "url": "https://iheart.4zzz.org.au/zed-digital"
+        }
+      ]
+    }
+  ]
+}

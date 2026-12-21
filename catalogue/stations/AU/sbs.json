@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "stations": [
+    {
+      "country": "Australia",
+      "description": "SBS | Australia | Arabic",
+      "frequency": "",
+      "id": "au-sbs-arabic",
+      "language": "Arabic",
+      "name": "SBS Arabic",
+      "streams": [
+        {
+          "label": "Icecast",
+          "url": "http://sbs-ice.streamguys1.com/sbs-arabic"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia | Multilingual",
+      "frequency": "",
+      "id": "au-sbs-popasia",
+      "language": "Multilingual",
+      "name": "SBS PopAsia",
+      "streams": [
+        {
+          "label": "Icecast",
+          "url": "http://sbs-ice.streamguys1.com/sbs-popasia"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia | Multilingual",
+      "frequency": "",
+      "id": "au-sbs-popdesi",
+      "language": "Multilingual",
+      "name": "SBS South Asian",
+      "streams": [
+        {
+          "label": "Icecast",
+          "url": "http://sbs-ice.streamguys1.com/sbs-popdesi"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia | Multilingual",
+      "frequency": "",
+      "id": "au-sbs1",
+      "language": "Multilingual",
+      "name": "SBS Radio 1",
+      "streams": [
+        {
+          "label": "Icecast",
+          "url": "http://sbs-ice.streamguys1.com/sbs1"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia | Multilingual",
+      "frequency": "",
+      "id": "au-sbs2",
+      "language": "Multilingual",
+      "name": "SBS Radio 2",
+      "streams": [
+        {
+          "label": "Icecast",
+          "url": "http://sbs-ice.streamguys1.com/sbs2"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia | Multilingual",
+      "frequency": "",
+      "id": "au-sbs3",
+      "language": "Multilingual",
+      "name": "SBS Radio 3",
+      "streams": [
+        {
+          "label": "Icecast",
+          "url": "http://sbs-ice.streamguys1.com/sbs3"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "PopLatino | Australia",
+      "frequency": "",
+      "id": "au-sbs4",
+      "language": "",
+      "name": "SBS Radio 4",
+      "streams": [
+        {
+          "label": "HLS",
+          "url": "https://sbs-hls.streamguys1.com/hls/sbs4/playlist.m3u8"
+        }
+      ]
+    },
+    {
+      "country": "Australia",
+      "description": "SBS | Australia",
+      "frequency": "",
+      "id": "au-sbschill",
+      "language": "",
+      "name": "SBS Chill",
+      "streams": [
+        {
+          "label": "HLS",
+          "url": "https://sbs-hls.streamguys1.com/sbs-web/sbschill/playlist.m3u8?aw_0_1st.playerid=sbs-web"
+        },
+        {
+          "label": "Icecast",
+          "url": "http://sbs-ice.streamguys1.com/sbschill"
+        }
+      ]
+    }
+  ]
+}
