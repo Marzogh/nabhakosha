@@ -22,13 +22,22 @@ Additional countries receive their own subset as they are added. See [the schema
 
 ## Data sources
 
-The Indian catalogue is derived from [codito/akashvani](https://github.com/codito/akashvani), an independently maintained directory of Akashvani stations. Prasar Bharati supplies the original radio streams and programme guides. The original fork files on `master` remain compatible with upstream. The `catalogue` branch uses a separate, validated snapshot so local changes are not overwritten by a new upstream catalogue.
+The Indian catalogue is derived from [codito/akashvani](https://github.com/codito/akashvani), an independently maintained directory of Akashvani stations. Prasar Bharati supplies the original radio streams and programme guides. The original Akashvani scraper and data live on `master`. Nabhakosha lives on `main` and builds from a separately validated upstream snapshot.
 
 See [SOURCES.md](SOURCES.md) for attribution and the distinction between source data, overrides and playback results.
 
+## Update the Akashvani mirror
+
+Update the upstream-compatible `master` separately from `main`:
+
+```sh
+git switch master
+git pull --ff-only https://github.com/codito/akashvani.git master
+```
+
 ## Build locally
 
-Python 3.10 or later is sufficient. No third-party Python packages are required to build or validate a release. The original `stations.json` in the fork is the offline bootstrap; after a successful synchronisation the builder uses the cached upstream snapshot instead.
+Python 3.10 or later is sufficient. No third-party Python packages are required to build or validate a release. The committed snapshot in `catalogue/upstream/` supports offline builds. Run `sync` to refresh it from Codito’s Akashvani repository.
 
 ```sh
 python -m unittest discover -s tests -v
@@ -57,7 +66,7 @@ Use `catalogue/enrichment/overrides.json` to supply verified corrections, extra 
 
 ## Publication and stream checks
 
-The `catalogue` branch is the publishing branch. Its GitHub Actions workflow checks for upstream changes daily and can be run manually. A successful refresh retrieves the JSON from a specific upstream commit. Failed or invalid refreshes preserve the last valid snapshot. Large withdrawals (more than the greater of ten stations or ten percent of the previous catalogue) require explicit review and approval through the manual workflow input. A release is created only when the published station content changes.
+The `main` branch is the publishing branch. Its GitHub Actions workflow checks for upstream changes daily and can be run manually. A successful refresh retrieves the JSON from a specific upstream commit. Failed or invalid refreshes preserve the last valid snapshot. Large withdrawals (more than the greater of ten stations or ten percent of the previous catalogue) require explicit review and approval through the manual workflow input. A release is created only when the published station content changes.
 
 The separate stream-check workflow tests actual audio decoding using FFmpeg, weekly and on demand. It reports failures without removing any station. Results refer only to the time and network location where the test was run; they do not guarantee reception elsewhere. The results are downloadable workflow artifacts rather than catalogue changes.
 

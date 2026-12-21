@@ -14,7 +14,7 @@ permissions:
   contents: read
 jobs:
   discover:
-    if: github.repository == 'Marzogh/nabhakosha' && github.ref == 'refs/heads/catalogue'
+    if: github.repository == 'Marzogh/nabhakosha' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     steps:

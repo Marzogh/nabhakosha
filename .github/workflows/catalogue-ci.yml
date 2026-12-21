@@ -1,7 +1,7 @@
 name: Validate catalogue source
 on:
   push:
-    branches: [catalogue]
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read

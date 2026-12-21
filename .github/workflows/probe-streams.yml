@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   decode:
-    if: github.repository == 'Marzogh/nabhakosha' && github.ref == 'refs/heads/catalogue'
+    if: github.repository == 'Marzogh/nabhakosha' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 180
     env:

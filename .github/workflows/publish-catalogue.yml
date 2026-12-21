@@ -15,7 +15,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.repository == 'Marzogh/nabhakosha' && github.ref == 'refs/heads/catalogue'
+    if: github.repository == 'Marzogh/nabhakosha' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 20
     env:
@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: catalogue
+          ref: main
           fetch-depth: 0
       - uses: actions/setup-python@v5
         with:
@@ -78,7 +78,7 @@ jobs:
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
             git commit -m 'Refresh catalogue source snapshot and station registry'
-            git push origin HEAD:catalogue
+            git push origin HEAD:main
           fi
       - name: Publish versioned assets
         if: env.HAS_RELEASE == 'true'
@@ -86,7 +86,7 @@ jobs:
         run: |
           set -euo pipefail
           local_head=$(git rev-parse HEAD)
-          remote_head=$(git ls-remote origin refs/heads/catalogue | cut -f1)
+          remote_head=$(git ls-remote origin refs/heads/main | cut -f1)
           if [ "$local_head" != "$remote_head" ]; then
             echo "Catalogue branch advanced; rerun the publication workflow." >&2
             exit 1
