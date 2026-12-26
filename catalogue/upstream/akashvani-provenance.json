@@ -1,7 +1,7 @@
 {
-  "lastSuccessfulSync": "2026-12-25T10:28:12Z",
+  "lastSuccessfulSync": "2026-12-26T09:55:12Z",
   "sha256": "ed4a4fd9c4ad2340e5da2d024c104f84ba23074935c3cbce43e512a3c3226a00",
   "source": "codito/akashvani",
   "stationCount": 277,
-  "upstreamCommit": "fe37c2a4ef7270acd95b78f972bcfeb355535f53"
+  "upstreamCommit": "d97e783586232e88e9105d63d557c0b89b161faf"
 }
